@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.4.2](https://github.com/networknt/light-codegen/tree/2.4.2) (2026-12-11)
+
+**Commits:**
+
+- upgrade to version 2.4.2 before release in patch branch ([e0441d6](https://github.com/networknt/light-codegen/commit/e0441d6a6e17b6351e4a2669cd7ed1a39de319aa)) (by Steve Hu)
+- upgrade jackson to 2.22.4 from 2.22.3 ([359cca7](https://github.com/networknt/light-codegen/commit/359cca7582fe6ebcab7642079b37ae5919fd1e8d)) (by Steve Hu)
+
 ## [2.4.1](https://github.com/networknt/light-codegen/tree/2.4.1) (2026-10-11)
 
 **Commits:**
