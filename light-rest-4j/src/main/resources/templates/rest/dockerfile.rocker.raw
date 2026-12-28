@@ -16,7 +16,7 @@ RUN $JAVA_HOME/bin/jlink \
     --add-modules \
         java.base,java.sql,java.naming,java.desktop,java.xml,jdk.crypto.cryptoki,jdk.crypto.ec,jdk.unsupported,java.management,java.security.jgss,java.net.http \
     --compress 2 \
-    --strip-debug \
+    --strip-java-debug-attributes \
     --no-header-files \
     --no-man-pages \
     --output "$JAVA_MINIMAL"
