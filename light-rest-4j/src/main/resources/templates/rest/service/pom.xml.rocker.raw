@@ -11,7 +11,7 @@
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
-    <artifactId>service</artifactId>
+    <artifactId>@if("com.networknt".equals(config.path("groupId").textValue())){@config.get("artifactId").textValue()-}service</artifactId>
     <packaging>jar</packaging>
     <description>The generated handler service interfaces that will be implemented by the service implementations in domain with business logic.</description>
 
