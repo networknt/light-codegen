@@ -11,7 +11,7 @@
     </parent>
 
     <modelVersion>4.0.0</modelVersion>
-    <artifactId>server</artifactId>
+    <artifactId>@if("com.networknt".equals(config.path("groupId").textValue())){@config.get("artifactId").textValue()-}server</artifactId>
     <packaging>jar</packaging>
     <description>API interface generated from the specification.</description>
 
@@ -22,7 +22,7 @@
         </dependency>
         <dependency>
             <groupId>@config.get("groupId").textValue()</groupId>
-            <artifactId>service</artifactId>
+            <artifactId>@if("com.networknt".equals(config.path("groupId").textValue())){@config.get("artifactId").textValue()-}service</artifactId>
         </dependency>
 
         <dependency>
@@ -145,6 +145,7 @@
         <dependency>
             <groupId>com.networknt</groupId>
             <artifactId>cache-explorer</artifactId>
+            <version>${version.light-4j}</version>
         </dependency>
         <dependency>
             <groupId>com.networknt</groupId>
@@ -270,7 +271,7 @@
     <build>
         <defaultGoal>install</defaultGoal>
         <directory>target</directory>
-        <finalName>${project.artifactId}</finalName>
+        <finalName>server</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
