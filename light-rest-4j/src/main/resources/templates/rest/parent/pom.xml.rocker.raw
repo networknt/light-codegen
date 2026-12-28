@@ -82,17 +82,17 @@
             </dependency>
             <dependency>
                 <groupId>@config.get("groupId").textValue()</groupId>
-                <artifactId>service</artifactId>
+                <artifactId>@if("com.networknt".equals(config.path("groupId").textValue())){@config.get("artifactId").textValue()-}service</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>@config.get("groupId").textValue()</groupId>
-                <artifactId>server</artifactId>
+                <artifactId>@if("com.networknt".equals(config.path("groupId").textValue())){@config.get("artifactId").textValue()-}server</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>@config.get("groupId").textValue()</groupId>
-                <artifactId>client</artifactId>
+                <artifactId>@if("com.networknt".equals(config.path("groupId").textValue())){@config.get("artifactId").textValue()-}client</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
@@ -294,14 +294,6 @@
                 <version>${version.kafka}</version>
             </dependency>
             }
-            <dependency>
-                <groupId>tools.jackson.core</groupId>
-                <artifactId>jackson-databind</artifactId>
-            </dependency>
-            <dependency>
-                <groupId>tools.jackson.core</groupId>
-                <artifactId>jackson-core</artifactId>
-            </dependency>
             <dependency>
                 <groupId>org.slf4j</groupId>
                 <artifactId>slf4j-api</artifactId>
