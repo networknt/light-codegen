@@ -98,5 +98,5 @@ dependencies {
 repositories {
     mavenLocal() // mavenLocal must be added first.
     mavenCentral()
-    jcenter()
+    maven { url = uri("https://central.sonatype.com/repository/maven-snapshots/") }
 }
