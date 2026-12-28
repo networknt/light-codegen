@@ -83,7 +83,7 @@ Resources:
             }
     @if(packageDocker) {
     Metadata:
-      DockerTag: java11-maven-v1
+      DockerTag: java25-maven-v1
       DockerContext: ./@with(s = op.get("functionName")){@s}
       Dockerfile: Dockerfile
     }

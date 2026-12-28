@@ -8,7 +8,7 @@
     <version>@config.get("version").textValue()</version>
 
     <properties>
-        <java.version>21</java.version>
+        <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.main.class>com.networknt.server.Server</project.main.class>
         <version.light-4j>2.4.1</version.light-4j>
@@ -82,17 +82,17 @@
             </dependency>
             <dependency>
                 <groupId>@config.get("groupId").textValue()</groupId>
-                <artifactId>service</artifactId>
+                <artifactId>@if("com.networknt".equals(config.path("groupId").textValue())){@config.get("artifactId").textValue()-}service</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>@config.get("groupId").textValue()</groupId>
-                <artifactId>server</artifactId>
+                <artifactId>@if("com.networknt".equals(config.path("groupId").textValue())){@config.get("artifactId").textValue()-}server</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>@config.get("groupId").textValue()</groupId>
-                <artifactId>client</artifactId>
+                <artifactId>@if("com.networknt".equals(config.path("groupId").textValue())){@config.get("artifactId").textValue()-}client</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
@@ -294,18 +294,6 @@
                 <version>${version.kafka}</version>
             </dependency>
             }
-            <dependency>
-                <groupId>com.fasterxml.jackson.core</groupId>
-                <artifactId>jackson-databind</artifactId>
-            </dependency>
-            <dependency>
-                <groupId>com.fasterxml.jackson.core</groupId>
-                <artifactId>jackson-core</artifactId>
-            </dependency>
-            <dependency>
-                <groupId>com.fasterxml.jackson.datatype</groupId>
-                <artifactId>jackson-datatype-jsr310</artifactId>
-            </dependency>
             <dependency>
                 <groupId>org.slf4j</groupId>
                 <artifactId>slf4j-api</artifactId>
