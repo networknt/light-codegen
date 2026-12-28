@@ -327,8 +327,15 @@
             <url>https://packages.confluent.io/maven/</url>
         </repository>
         <repository>
+            <!-- Override Confluent's repository to prevent conflicting Everit artifacts. -->
             <id>jitpack.io</id>
             <url>https://jitpack.io</url>
+            <releases>
+                <enabled>false</enabled>
+            </releases>
+            <snapshots>
+                <enabled>false</enabled>
+            </snapshots>
         </repository>
         }
        <repository>
