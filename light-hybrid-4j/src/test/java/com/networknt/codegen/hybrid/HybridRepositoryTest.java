@@ -32,7 +32,10 @@ class HybridRepositoryTest {
         for (Path dir : List.of(serverDir, serviceDir)) {
             var pom = DocumentBuilderFactory.newDefaultInstance().newDocumentBuilder()
                     .parse(dir.resolve("pom.xml").toFile());
-            String repository = "/project/repositories/repository[id='jitpack.io']";
+            String repos = "/project/repositories/repository";
+            assertEquals("https://central.sonatype.com/repository/maven-snapshots/",
+                    xpath.evaluate(repos + "[snapshots/enabled='true' and releases/enabled='false']/url", pom));
+            String repository = repos + "[id='jitpack.io']";
             assertEquals("false", xpath.evaluate(repository + "/releases/enabled", pom), dir.toString());
             assertEquals("false", xpath.evaluate(repository + "/snapshots/enabled", pom), dir.toString());
         }

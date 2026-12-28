@@ -100,10 +100,11 @@ dependencies {
 @with(version = config.get("version").textValue()){version = "@version"}
 repositories {
     mavenLocal() // mavenLocal must be added first.
-    jcenter()
+    mavenCentral()
+    maven { url = uri("https://central.sonatype.com/repository/maven-snapshots/") }
     @if(config.get("supportAvro").booleanValue()){
     maven {
-        url = uri("http://packages.confluent.io/maven/")
+        url = uri("https://packages.confluent.io/maven/")
     }
     }
 }
